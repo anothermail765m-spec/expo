@@ -1,5 +1,15 @@
 # Changelog
 
+## 58.1.0
+
+### Minor Changes
+
+- [Android] Add `contrastLevel` to the Jetpack Compose `Host`, `getMaterialColors`, and `useMaterialColors`. It sets the contrast of the Material 3 palette that `seedColor` generates, from `-1` to `1`. ([#54474](https://github.com/expo/expo/pull/54474) by [@intergalacticspacehighway](https://github.com/intergalacticspacehighway))
+
+### Patch Changes
+
+- [Android] Fix `LazyColumn` and `LazyRow` content disappearing before a navigation pop transition finishes. `ExpoComposeView` now has an `onComposableChildrenChanged()` hook that is not called while a removed child is still animating out, and the lazy list views update their child state from it. ([#54361](https://github.com/expo/expo/pull/54361) by [@intergalacticspacehighway](https://github.com/intergalacticspacehighway))
+
 ## 58.0.30
 
 ### Patch Changes

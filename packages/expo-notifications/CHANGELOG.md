@@ -1,5 +1,15 @@
 # Changelog
 
+## 58.1.11
+
+### Patch Changes
+
+- [iOS] Accept `null` in `setRegistrationInfoAsync` so `setAutoServerRegistrationEnabledAsync(false)` resolves and clears stored registration info.
+
+  [Android] Reject `setAutoServerRegistrationEnabledAsync(false)` when the stored registration info cannot be deleted.
+
+  ([#54431](https://github.com/expo/expo/pull/54431) by [@emmanuelchucks](https://github.com/emmanuelchucks))
+
 ## 58.1.10
 
 ### Patch Changes
